@@ -1,6 +1,6 @@
-## PCB Ordering Checklist
+# PCB Ordering Checklist
 
-### Preparation
+## Preparation
 
 - Open a form to submit a new issue to GH
 - Set title as _Order batch #x of yyyy Rev z_, where _x_ is the batch number, _yyyy_ is the PCB part name and _z_ is the revision number of _yyyy_.
@@ -9,11 +9,13 @@
 - Indicate the number of copies in the issue description. 
 - Submit the issue. 
 
-### Release
+## Release
 
 Just for first batch of the same revision. Skip this when ordering an already released revision.
 
-- Create a new branch named _issue/x_, where _x_ is the GH issue number corresponding to the ordering. 
+### Plotting
+
+- Ensure working on `master` branch
 - Open the project in KICAD Pcbnew. 
 - Perform design rules check, ensuring there is no issue. 
 - Ensure the copyright note indicates the right revision number
@@ -37,11 +39,16 @@ Just for first batch of the same revision. Skip this when ordering an already re
 - Generate a ZIP file with the renamed dir named `<pcb name>_rev<rev number>.zip` in another directory out from the Git repository
 - Remove `<pcb name>_rev<rev number>` directory
 - If there are changes in the Git repo, commit and push them to `master` branch indicating _Update plot preferences_ in the commit title.
+
+### Releasing
+
 - Open a [form to draft a new release](https://github.com/apoloval/artemisa/releases/new). 
 - Select `<pcb name>-rev<rev number>` as tag
 - Select the appropriate release title and message
 - Attach the ZIP file generated above
 - Submit the form
+- Edit the PCB copyright note in the PCB to set the next revision number in the label and save.
+- Commit and push the changes to `master` with the message _Bump <part name> to rev<rev number>_
 
 ### Ordering
 
