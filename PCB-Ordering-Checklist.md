@@ -34,13 +34,13 @@ Just for first batch of the same revision. Skip this when ordering an already re
 ### Releasing
 
 - In the project changelog, mark all the _unreleased_ changes as the new revision.
+- Commit and push the changes to `master` with the message _Bump <part name> to rev<rev number>_
 - Open a [form to draft a new release](https://github.com/apoloval/artemisa/releases/new). 
 - Select `<pcb name>-rev<rev number>` as tag
 - Select the appropriate release title
 - Paste the contents of the changelog for this release in the message field
 - Attach the ZIP file generated above
 - Submit the form
-- Commit and push the changes to `master` with the message _Bump <part name> to rev<rev number>_
 
 ### Ordering
 
